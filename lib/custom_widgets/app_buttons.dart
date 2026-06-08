@@ -139,8 +139,8 @@ class OnButton extends StatelessWidget {
         padding: const EdgeInsets.symmetric(horizontal: 18),
         decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(100),
-            color: AppColors.blue.withOpacity(0.2),
-          border: Border.all(width: 1,color: AppColors.bluetez.withOpacity(0))
+            color: AppColors.blue.withValues(alpha :0.2),
+          border: Border.all(width: 1,color: AppColors.bluetez.withValues(alpha :0))
         ),
 
         child: Row(
@@ -191,9 +191,9 @@ class EmailTextField extends StatelessWidget {
       child: Center(
         child: TextFormField(
           controller: controller,
-
+          cursorColor: AppColors.blue,
           keyboardType: TextInputType.emailAddress, // Email keyboard
-          style: const TextStyle(color: Colors.white), // Typed text color
+          style: const TextStyle(color: Colors.black), // Typed text color
           decoration: InputDecoration(
             fillColor: Color(0xFFE0E0E0),
             filled: true,
@@ -266,6 +266,7 @@ class _PasswordTextFieldState extends State<PasswordTextField> {
       ),
       child: Center(
         child: TextFormField(
+          cursorColor: AppColors.blue,
           controller: widget.controller,
           style: GoogleFonts.poppins(
             color: const Color(0xFF575757),

@@ -92,7 +92,7 @@ class _CartScreenState extends State<CartScreen> {
                 height: width * 0.13,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: AppColors.blue.withOpacity(0.6),
+                  color: AppColors.blue.withValues(alpha :0.6),
                 ),
                 child: Icon(Icons.arrow_back, color: Colors.white, size: width * 0.070),
               ),
@@ -208,7 +208,7 @@ class _CartScreenState extends State<CartScreen> {
         borderRadius: BorderRadius.circular(28),
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withOpacity(0.03),
+            color: Colors.black.withValues(alpha :0.03),
             spreadRadius: 1,
             blurRadius: 10,
             offset: const Offset(0, 4),
@@ -239,7 +239,7 @@ class _CartScreenState extends State<CartScreen> {
                 child: Container(
                   padding: EdgeInsets.symmetric(horizontal: width * 0.03, vertical: height * 0.006),
                   decoration: BoxDecoration(
-                    color: AppColors.blue.withOpacity(0.85),
+                    color: AppColors.blue.withValues(alpha :0.85),
                     borderRadius: BorderRadius.circular(100),
                   ),
                   child: Text(
@@ -267,7 +267,7 @@ class _CartScreenState extends State<CartScreen> {
                     height: width * 0.1,
                     decoration: BoxDecoration(
                       shape: BoxShape.circle,
-                      //color: AppColors.blue.withOpacity(0.6),
+                      //color: AppColors.blue.withValues(alpha :0.6),
                       image:  DecorationImage(
                         image: AssetImage('assets/images/heart.png'),
                         fit: BoxFit.cover,

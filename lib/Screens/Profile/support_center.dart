@@ -66,7 +66,7 @@ class _SupportCenterScreenState extends State<SupportCenterScreen> {
                 height: width * 0.13,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: AppColors.blue.withOpacity(0.6),
+                  color: AppColors.blue.withValues(alpha :0.6),
                 ),
                 child: Icon(Icons.arrow_back, color: Colors.white, size: width * 0.070),
               ),
@@ -115,7 +115,7 @@ class _SupportCenterScreenState extends State<SupportCenterScreen> {
                   height: height * 0.26, // Scaled box size mapping Figma presentation
                   padding: EdgeInsets.all(width * 0.05),
                   decoration: BoxDecoration(
-                    color: AppColors.grey.withOpacity(0.7), // Theme grey matching fill
+                    color: AppColors.grey.withValues(alpha :0.7), // Theme grey matching fill
                     borderRadius: BorderRadius.circular(18), // High smoothness curves
                   ),
                   child: Column(
@@ -223,7 +223,7 @@ class _SupportCenterScreenState extends State<SupportCenterScreen> {
       children: [
         InkWell(
           onTap: onTap,
-          splashColor: AppColors.blue.withOpacity(0.1),
+          splashColor: AppColors.blue.withValues(alpha :0.1),
           highlightColor: Colors.transparent,
           child: Container(
             width: double.infinity,

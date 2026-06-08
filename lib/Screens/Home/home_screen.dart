@@ -5,6 +5,7 @@ import 'package:get/get_navigation/src/routes/transitions_type.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:island_pass/Screens/Home/detail_reservation.dart';
 import 'package:island_pass/Screens/Home/notification_screen.dart';
+import 'package:island_pass/custom_widgets/app_colors.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -63,8 +64,8 @@ class _HomeScreenState extends State<HomeScreen> {
                           Text(
                             "Stay Tunned with Island Pass",
                             style: GoogleFonts.poppins(
-                              fontSize: width * 0.028,
-                              color: darkText.withValues(alpha: 0.7),
+                              fontSize: width * 0.030,
+                              color: darkText,
                               fontWeight: FontWeight.w500,
                             ),
                           ),
@@ -448,13 +449,12 @@ class _HomeScreenState extends State<HomeScreen> {
 
   Widget _buildMapExploreCard(double width, double height) {
     return Container(
-      height: height * 0.24,
+      height: height * 0.28,
       decoration: BoxDecoration(
-        //borderRadius: BorderRadius.circular(width * 0.05),
+        borderRadius: BorderRadius.circular(width * 0.07),
         image: const DecorationImage(
-          // Aapke pas map ki image ka jo bhi path ho yahan laga dein
           image: AssetImage('assets/images/map.png'),
-          fit: BoxFit.contain,
+          fit: BoxFit.cover,
         ),
         //color: Colors.grey.shade300, // Fallback if image not found
       ),
@@ -507,10 +507,18 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                     ],
                   ),
-                  CircleAvatar(
-                    radius: width * 0.035,
-                    backgroundColor: Colors.white.withValues(alpha: 0.3),
-                    child: Icon(Icons.arrow_forward, color: Colors.white, size: width * 0.04),
+                  Container(
+                    decoration: BoxDecoration(
+                      border: Border.all(color: AppColors.bgcolor),
+                      borderRadius: BorderRadius.circular(width * 0.04)
+                    ),
+                    child: CircleAvatar(
+                      radius: width * 0.04,
+
+                      backgroundColor: Color(0xFFD7D7D7).withValues(alpha: 0.3),
+                      child: Icon(Icons.arrow_forward,
+                          color: Colors.white, size: width * 0.055),
+                    ),
                   ),
                 ],
               ),

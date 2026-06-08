@@ -52,7 +52,7 @@ class _RatingScreenState extends State<RatingScreen> {
                 height: width * 0.13,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: AppColors.blue.withOpacity(0.6),
+                  color: AppColors.blue.withValues(alpha :0.6),
                 ),
                 child: Icon(Icons.arrow_back, color: Colors.white, size: width * 0.070),
               ),
@@ -107,7 +107,7 @@ class _RatingScreenState extends State<RatingScreen> {
                       width: width * 0.65,
                       height: height * 0.28,
                       decoration: BoxDecoration(
-                        color: AppColors.grey2.withOpacity(0.3),
+                        color: AppColors.grey2.withValues(alpha :0.3),
                         borderRadius: BorderRadius.circular(20),
                       ),
                       child: const Center(
@@ -125,8 +125,8 @@ class _RatingScreenState extends State<RatingScreen> {
                 "How was your experience?",
                 style: GoogleFonts.poppins(
                   color: AppColors.black,
-                  fontSize: width * 0.052,
-                  fontWeight: FontWeight.w700,
+                  fontSize: width * 0.047,
+                  fontWeight: FontWeight.w600,
                 ),
               ),
 
@@ -169,7 +169,7 @@ class _RatingScreenState extends State<RatingScreen> {
                   vertical: height * 0.015,
                 ),
                 decoration: BoxDecoration(
-                  color: AppColors.grey.withOpacity(0.7), // Standard input gray capsule fill
+                  color: AppColors.grey.withValues(alpha :0.7), // Standard input gray capsule fill
                   borderRadius: BorderRadius.circular(18),
                 ),
                 child: TextFormField(

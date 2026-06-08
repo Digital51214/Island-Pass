@@ -40,7 +40,7 @@ class AccountSettingsScreen extends StatelessWidget {
                 height: width * 0.13,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: AppColors.blue.withOpacity(0.6),
+                  color: AppColors.blue.withValues(alpha :0.6),
                 ),
                 child: Icon(
                   Icons.arrow_back,
@@ -156,7 +156,7 @@ class AccountSettingsScreen extends StatelessWidget {
       children: [
         InkWell(
           onTap: onTap,
-          splashColor: AppColors.blue.withOpacity(0.1),
+          splashColor: AppColors.blue.withValues(alpha :0.1),
           highlightColor: Colors.transparent,
           child: Container(
             width: double.infinity,

@@ -38,7 +38,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
       context: context,
       barrierDismissible: true,
       barrierLabel: "LogoutDialog",
-      barrierColor: Colors.black.withOpacity(0.15), // Light dim background overlay
+      barrierColor: Colors.black.withValues(alpha :0.15), // Light dim background overlay
       transitionDuration: const Duration(milliseconds: 220),
       pageBuilder: (context, anim1, anim2) {
         return BackdropFilter(
@@ -174,19 +174,19 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     Text(
                       "Profile",
                       style: GoogleFonts.poppins(
-                        fontSize: width * 0.064,
+                        fontSize: width * 0.058,
                         fontWeight: FontWeight.w700,
                         color: darkText,
-                        letterSpacing: -0.5,
+                        //letterSpacing: -0.5,
                       ),
                     ),
-                    SizedBox(height: height * 0.002),
+                    // SizedBox(height: height * 0.002),
                     Text(
                       "Account settings & Profile view",
                       style: GoogleFonts.poppins(
-                        fontSize: width * 0.034,
+                        fontSize: width * 0.032,
                         fontWeight: FontWeight.w500,
-                        color: greyText,
+                        color: darkText,
                       ),
                     ),
                   ],

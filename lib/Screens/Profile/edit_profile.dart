@@ -124,9 +124,9 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
             width: width * 0.16,
             height: width * 0.16,
             decoration: BoxDecoration(
-              color: AppColors.blue.withOpacity(0.2),
+              color: AppColors.blue.withValues(alpha :0.2),
               shape: BoxShape.circle,
-              border: Border.all(color: AppColors.blue.withOpacity(0.5), width: 1),
+              border: Border.all(color: AppColors.blue.withValues(alpha :0.5), width: 1),
             ),
             child: Icon(icon, color: AppColors.blue, size: width * 0.07),
           ),
@@ -172,7 +172,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                 height: width * 0.13,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: AppColors.blue.withOpacity(0.6),
+                  color: AppColors.blue.withValues(alpha :0.6),
                 ),
                 child: Icon(Icons.arrow_back, color: Colors.white, size: width * 0.070),
               ),
@@ -248,7 +248,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                               height: width * 0.11,
                               decoration: BoxDecoration(
                                 shape: BoxShape.circle,
-                                //color: AppColors.blue.withOpacity(0.75),
+                                //color: AppColors.blue.withValues(alpha :0.75),
                                 image: DecorationImage(
                                     image: AssetImage("assets/images/heart.png")
                                 ),
@@ -347,7 +347,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
       height: height * 0.08, // Responsive box height
       padding: EdgeInsets.symmetric(horizontal: width * 0.06),
       decoration: BoxDecoration(
-        color: AppColors.grey.withOpacity(0.7), // Figma grey theme representation
+        color: AppColors.grey.withValues(alpha :0.7), // Figma grey theme representation
         borderRadius: BorderRadius.circular(20),
       ),
       child: Row(

@@ -41,18 +41,18 @@ class _BookingScreenState extends State<BookingScreen> {
               Text(
                 "My Bookings",
                 style: GoogleFonts.poppins(
-                  fontSize: width * 0.064,
+                  fontSize: width * 0.058,
                   fontWeight: FontWeight.bold,
                   color: darkText,
                 ),
               ),
-              SizedBox(height: height * 0.003),
+              //SizedBox(height: height * 0.003),
               Text(
                 "Book your vibes with Island Pass",
                 style: GoogleFonts.poppins(
-                  fontSize: width * 0.035,
+                  fontSize: width * 0.032,
                   fontWeight: FontWeight.w500,
-                  color: darkText.withOpacity(0.8),
+                  color: darkText,
                 ),
               ),
 
@@ -103,7 +103,7 @@ class _BookingScreenState extends State<BookingScreen> {
         height: height * 0.045,
         decoration: BoxDecoration(
           // Active state uses solid cyan, inactive uses lighter cyan
-          color: isActive ? cyanAccent : cyanAccent.withOpacity(0.4),
+          color: isActive ? cyanAccent : cyanAccent.withValues(alpha :0.4),
           borderRadius: BorderRadius.circular(width * 0.5),
         ),
         child: Center(
@@ -206,7 +206,7 @@ class _BookingScreenState extends State<BookingScreen> {
         // EXACT SHADOW AS REQUESTED: Blur 4, X 0, Y 0, Spread 0
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withOpacity(0.2), // Light shadow
+            color: Colors.black.withValues(alpha :0.2), // Light shadow
             blurRadius: 4,
             spreadRadius: 0,
             offset: const Offset(0, 0),
@@ -239,7 +239,7 @@ class _BookingScreenState extends State<BookingScreen> {
                   child: Container(
                     padding: EdgeInsets.symmetric(horizontal: width * 0.03, vertical: height * 0.005),
                     decoration: BoxDecoration(
-                      color: cyanAccent.withOpacity(0.8), // Slightly transparent tag
+                      color: cyanAccent.withValues(alpha :0.8), // Slightly transparent tag
                       borderRadius: BorderRadius.circular(width * 0.5),
                     ),
                     child: Text(

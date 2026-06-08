@@ -31,18 +31,18 @@ class FavoriteScreen extends StatelessWidget {
               Text(
                 "Your Collection",
                 style: GoogleFonts.poppins(
-                  fontSize: width * 0.064,
+                  fontSize: width * 0.058,
                   fontWeight: FontWeight.bold,
                   color: darkText,
                 ),
               ),
-              SizedBox(height: height * 0.003),
+              // SizedBox(height: height * 0.003),
               Text(
                 "Explore your saved gems",
                 style: GoogleFonts.poppins(
-                  fontSize: width * 0.035,
+                  fontSize: width * 0.032,
                   fontWeight: FontWeight.w500,
-                  color: darkText.withOpacity(0.6),
+                  color: darkText,
                 ),
               ),
 
@@ -74,14 +74,14 @@ class FavoriteScreen extends StatelessWidget {
                         vertical: height * 0.008,
                       ),
                       decoration: BoxDecoration(
-                        color: cyanAccent.withOpacity(0.7),
+                        color: cyanAccent.withValues(alpha :0.7),
                         borderRadius: BorderRadius.circular(width * 0.5),
                       ),
                       child: Row(
                         children: [
                           Icon(
                             Icons.tune, // Filter icon
-                            size: width * 0.05,
+                            size: width * 0.04,
                             color: Colors.white,
                           ),
                           SizedBox(width: width * 0.015),
@@ -89,7 +89,7 @@ class FavoriteScreen extends StatelessWidget {
                             "Filter",
                             style: GoogleFonts.poppins(
                               color: Colors.white,
-                              fontSize: width * 0.036,
+                              fontSize: width * 0.033,
                               fontWeight: FontWeight.w500,
                             ),
                           ),
@@ -178,7 +178,7 @@ class FavoriteScreen extends StatelessWidget {
         // EXACT SHADOW CONFIGURATION: Blur 4, Spread 0, Offset 0, 0
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withOpacity(0.15),
+            color: Colors.black.withValues(alpha :0.15),
             blurRadius: 4,
             spreadRadius: 0,
             offset: const Offset(0, 0),
@@ -210,8 +210,8 @@ class FavoriteScreen extends StatelessWidget {
             //         end: Alignment.bottomCenter,
             //         colors: [
             //           Colors.transparent,
-            //           Colors.black.withOpacity(0.1),
-            //           Colors.black.withOpacity(0.7),
+            //           Colors.black.withValues(alpha :0.1),
+            //           Colors.black.withValues(alpha :0.7),
             //         ],
             //         stops: const [0.4, 0.6, 1.0],
             //       ),
@@ -255,7 +255,7 @@ class FavoriteScreen extends StatelessWidget {
                             vertical: height * 0.005,
                           ),
                           decoration: BoxDecoration(
-                            color: cyanAccent.withOpacity(0.65),
+                            color: cyanAccent.withValues(alpha :0.65),
                             borderRadius: BorderRadius.circular(width * 0.5),
                           ),
                           child: Text(
@@ -286,13 +286,13 @@ class FavoriteScreen extends StatelessWidget {
                             Icon(
                               Icons.location_on_outlined,
                               size: width * 0.035,
-                              color: Colors.white.withOpacity(0.8),
+                              color: Colors.white.withValues(alpha :0.8),
                             ),
                             SizedBox(width: width * 0.01),
                             Text(
                               location,
                               style: GoogleFonts.poppins(
-                                color: Colors.white.withOpacity(0.8),
+                                color: Colors.white.withValues(alpha :0.8),
                                 fontSize: width * 0.032,
                                 fontWeight: FontWeight.w400,
                               ),
@@ -316,9 +316,9 @@ class FavoriteScreen extends StatelessWidget {
                               TextSpan(
                                 text: rateUnit,
                                 style: GoogleFonts.poppins(
-                                  color: Colors.white.withOpacity(0.9),
+                                  color: priceYellow,
                                   fontSize: width * 0.035,
-                                  fontWeight: FontWeight.w400,
+                                  fontWeight: FontWeight.w600,
                                 ),
                               ),
                             ],
@@ -337,8 +337,8 @@ class FavoriteScreen extends StatelessWidget {
                     },
                     child: Container(
                       padding: EdgeInsets.symmetric(
-                        horizontal: width * 0.05,
-                        vertical: height * 0.012,
+                        horizontal: width * 0.07,
+                        vertical: height * 0.015,
                       ),
                       decoration: BoxDecoration(
                         color: cyanAccent,
@@ -349,7 +349,7 @@ class FavoriteScreen extends StatelessWidget {
                           buttonText,
                           style: GoogleFonts.poppins(
                             color: Colors.white,
-                            fontSize: width * 0.035,
+                            fontSize: width * 0.031,
                             fontWeight: FontWeight.w600,
                           ),
                         ),

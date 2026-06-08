@@ -77,7 +77,7 @@ class _AuthScreenState extends State<AuthScreen> {
                     end: Alignment.bottomCenter,
                     colors: [
                       Colors.transparent,
-                      solidBgColor.withOpacity(0.7),
+                      solidBgColor.withValues(alpha :0.7),
                       solidBgColor,
                       // End par puri tarah solid taake blend ho jaye
                     ],
@@ -125,15 +125,15 @@ class _AuthScreenState extends State<AuthScreen> {
                     height: height * 0.72,
                     decoration: BoxDecoration(
                       border: Border(
-                        top: BorderSide(color: Colors.white.withOpacity(0.5),
+                        top: BorderSide(color: Colors.white.withValues(alpha :0.5),
                             width: 1.5),
                       ),
                       gradient: LinearGradient(
                         begin: Alignment.topCenter,
                         end: Alignment.bottomCenter,
                         colors: [
-                          Color(0xFFCCCCCC).withOpacity(0.7),
-                          Color(0xFFCCCCCC).withOpacity(0.7),
+                          Color(0xFFCCCCCC).withValues(alpha :0.7),
+                          Color(0xFFCCCCCC).withValues(alpha :0.7),
                         ],
                         stops: const [0.0, 0.0],
                       ),
@@ -163,7 +163,7 @@ class _AuthScreenState extends State<AuthScreen> {
                               Container(
                                 height: height * 0.003,
                                 width: width * 0.88,
-                                color: Colors.white.withOpacity(0.9),
+                                color: Colors.white.withValues(alpha :0.9),
                               ),
                               AnimatedPositioned(
                                 duration: const Duration(milliseconds: 300),
@@ -203,20 +203,20 @@ class _AuthScreenState extends State<AuthScreen> {
                           Row(
                             children: [
                               Expanded(child: Divider(color:
-                              Colors.black.withOpacity(0.5))),
+                              Colors.black.withValues(alpha :0.5))),
                               Padding(
                                 padding: EdgeInsets.symmetric(
                                     horizontal: width * 0.04),
                                 child: Text(
                                   'or',
                                   style: GoogleFonts.poppins(
-                                    color: Colors.black.withOpacity(0.9),
+                                    color: Colors.black.withValues(alpha :0.9),
                                     fontSize: width * 0.038,
                                   ),
                                 ),
                               ),
                               Expanded(child: Divider(color:
-                              Colors.black.withOpacity(0.5))),
+                              Colors.black.withValues(alpha :0.5))),
                             ],
                           ),
 
@@ -305,7 +305,7 @@ class _AuthScreenState extends State<AuthScreen> {
             style: GoogleFonts.poppins(
               fontSize: width * 0.045,
               fontWeight: isActive ? FontWeight.w700 : FontWeight.w500,
-              color: isActive ? Colors.black : Colors.white.withOpacity(0.9),
+              color: isActive ? Colors.black : Colors.white.withValues(alpha :0.9),
             ),
           ),
         ),
@@ -337,13 +337,13 @@ class _AuthScreenState extends State<AuthScreen> {
                     height: width * 0.05,
                     decoration: BoxDecoration(
                       shape: BoxShape.circle,
-                      color: _rememberMe ? AppColors.bluetez : Colors
+                      color: _rememberMe ? Color(0xFFC5C5C5) : Colors
                           .transparent,
                       border: Border.all(color: _rememberMe ?
-                      AppColors.bluetez : const Color(0xFFC5C5C5)),
+                      Color(0xFFC5C5C5) : const Color(0xFFC5C5C5)),
                     ),
                     child: _rememberMe ? Icon(Icons.check,
-                        size: width * 0.035, color: Colors.white) : null,
+                        size: width * 0.035, color: AppColors.blue) : null,
                   ),
                 ),
                 SizedBox(width: width * 0.02),
@@ -369,9 +369,9 @@ class _AuthScreenState extends State<AuthScreen> {
                 style: GoogleFonts.poppins(
                   fontSize: width * 0.035,
                   fontWeight: FontWeight.w600,
-                  color: AppColors.bluetez,
+                  color: AppColors.blue,
                   decoration: TextDecoration.underline,
-                  decorationColor: AppColors.bluetez,
+                  decorationColor: AppColors.blue,
                 ),
               ),
             ),
@@ -406,14 +406,14 @@ class _AuthScreenState extends State<AuthScreen> {
                 height: width * 0.05,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: _isAgreed ? AppColors.bluetez : Colors.transparent,
+                  color: _isAgreed ? Color(0xFFC5C5C5) : Colors.transparent,
                   border: Border.all(
-                      color: _isAgreed ? AppColors.bluetez : const Color(
+                      color: _isAgreed ? Color(0xFFC5C5C5) : const Color(
                           0xFFC5C5C5)),
                 ),
                 child: _isAgreed
                     ? Icon(
-                    Icons.check, size: width * 0.035, color: Colors.white)
+                    Icons.check, size: width * 0.035, color: AppColors.blue)
                     : null,
               ),
             ),
@@ -436,7 +436,7 @@ class _AuthScreenState extends State<AuthScreen> {
                           );
                         },
                       text: "terms & conditions",
-                      style: GoogleFonts.poppins(color: AppColors.bluetez,
+                      style: GoogleFonts.poppins(color: AppColors.blue,
                           fontWeight: FontWeight.w600,
                           decoration: TextDecoration.underline),
                     ),
@@ -451,7 +451,7 @@ class _AuthScreenState extends State<AuthScreen> {
                           );
                         },
                       text: "privacy policy",
-                      style: GoogleFonts.poppins(color: AppColors.bluetez,
+                      style: GoogleFonts.poppins(color: AppColors.blue,
                           fontWeight: FontWeight.w600,
                           decoration: TextDecoration.underline),
 

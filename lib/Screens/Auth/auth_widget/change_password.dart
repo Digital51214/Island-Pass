@@ -61,7 +61,7 @@ class _ChangePasswordScreenState extends State<ChangePasswordScreen> {
                 height: width * 0.13,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: AppColors.blue.withOpacity(0.6),
+                  color: AppColors.blue.withValues(alpha :0.6),
                 ),
                 child: Icon(Icons.arrow_back, color: Colors.white, size: width * 0.070),
               ),
@@ -169,7 +169,7 @@ class _ChangePasswordScreenState extends State<ChangePasswordScreen> {
       height: height * 0.075, // Responsive input block height matching figma scale
       padding: EdgeInsets.symmetric(horizontal: width * 0.05),
       decoration: BoxDecoration(
-        color: AppColors.grey.withOpacity(0.7), // Perfect light grey matching background fill
+        color: AppColors.grey.withValues(alpha :0.7), // Perfect light grey matching background fill
         borderRadius: BorderRadius.circular(24), // Oval pill layout shape
       ),
       child: Center(

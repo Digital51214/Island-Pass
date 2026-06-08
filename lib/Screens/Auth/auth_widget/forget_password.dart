@@ -82,10 +82,10 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
             mainAxisAlignment: MainAxisAlignment.start,
             children: [
               Text(
-                "Forgot password?",
+                "Forgot password",
                 style: GoogleFonts.poppins(
                   color: Colors.black,
-                  fontSize: width * 0.060,
+                  fontSize: width * 0.057,
                   fontWeight: FontWeight.w700, // Bold font
                 ),
               ),
@@ -94,7 +94,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                 "Enter your email to reset password",
                 style: GoogleFonts.poppins(
                   color: Colors.black,
-                  fontSize: width * 0.034,
+                  fontSize: width * 0.032,
                   fontWeight: FontWeight.w400,
                 ),
               ),

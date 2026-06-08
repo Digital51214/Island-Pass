@@ -82,7 +82,7 @@ class NotificationScreen extends StatelessWidget {
                 height: width * 0.13,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: AppColors.blue.withOpacity(0.6),
+                  color: AppColors.blue.withValues(alpha :0.6),
                 ),
                 child: Icon(Icons.arrow_back, color: Colors.white, size: width * 0.070),
               ),
@@ -104,7 +104,7 @@ class NotificationScreen extends StatelessWidget {
               ),
               SizedBox(height: height * 0.004),
               Text(
-                "See your notification hisotry", // Kept exactly matching Figma typo element
+                "See your notification history", // Kept exactly matching Figma typo element
                 style: GoogleFonts.poppins(
                   color: AppColors.black,
                   fontSize: width * 0.032,
@@ -188,9 +188,9 @@ class NotificationScreen extends StatelessWidget {
   }) {
     return Container(
       width: double.infinity,
-      margin: EdgeInsets.only(bottom: height * 0.02), // Continuous standard responsive cards mapping gaps
+      margin: EdgeInsets.only(bottom: height * 0.01), // Continuous standard responsive cards mapping gaps
       decoration: BoxDecoration(
-        color: AppColors.grey.withOpacity(0.7), // Theme card body canvas fill
+        color: AppColors.grey.withValues(alpha :0.7), // Theme card body canvas fill
         borderRadius: BorderRadius.circular(22),
       ),
       clipBehavior: Clip.antiAlias, // Taake internal line decoration background clip na ho border curve par
@@ -224,7 +224,7 @@ class NotificationScreen extends StatelessWidget {
                         style: GoogleFonts.poppins(
                           color: AppColors.black,
                           fontSize: width * 0.038,
-                          fontWeight: FontWeight.w600,
+                          fontWeight: FontWeight.w500,
                         ),
                       ),
                     ),
@@ -244,8 +244,8 @@ class NotificationScreen extends StatelessWidget {
                 Text(
                   notification.description,
                   style: GoogleFonts.poppins(
-                    color: AppColors.black.withOpacity(0.85),
-                    fontSize: width * 0.032, // Completely fluid font scale (~12.5px)
+                    color: AppColors.black.withValues(alpha :0.9),
+                    fontSize: width * 0.031, // Completely fluid font scale (~12.5px)
                     fontWeight: FontWeight.w400,
                     height: 1.35, // Proper readable line height matching visual specs
                   ),

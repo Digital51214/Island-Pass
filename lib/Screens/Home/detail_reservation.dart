@@ -102,7 +102,7 @@ class _DetailReservationScreenState extends State<DetailReservationScreen> {
                               child: CircleAvatar(
                                 radius: width * 0.055,
                                 backgroundImage: AssetImage('assets/images/heart.png'),
-                                //backgroundColor: AppColors.blue.withOpacity(0.6),
+                                //backgroundColor: AppColors.blue.withValues(alpha :0.6),
                                 child: const Icon(Icons.arrow_back, color: Colors.white),
                               ),
                             ),
@@ -112,7 +112,7 @@ class _DetailReservationScreenState extends State<DetailReservationScreen> {
                               },
                               child: CircleAvatar(
                                 radius: width * 0.055,
-                                // backgroundColor: AppColors.blue.withOpacity(0.6),
+                                // backgroundColor: AppColors.blue.withValues(alpha :0.6),
                                 backgroundImage: AssetImage('assets/images/heart.png'),
                                 child: Icon(
                                   _isFavorite ? Icons.favorite : Icons.favorite_border_rounded,
@@ -132,16 +132,16 @@ class _DetailReservationScreenState extends State<DetailReservationScreen> {
                         child: Container(
                           padding: EdgeInsets.all(width * 0.04),
                           decoration: BoxDecoration(
-                            //color: Colors.white.withOpacity(0.92),
+                            //color: Colors.white.withValues(alpha :0.92),
                             image:  DecorationImage(
                               image: AssetImage('assets/images/detail_reservation.png'),
                               fit: BoxFit.cover,
                             ),
                             borderRadius: BorderRadius.circular(24),
-                            border: Border.all(color: Colors.white.withOpacity(0.5)),
+                            border: Border.all(color: Colors.white.withValues(alpha :0.5)),
                             boxShadow: [
                               BoxShadow(
-                                color: Colors.black.withOpacity(0.06),
+                                color: Colors.black.withValues(alpha :0.06),
                                 blurRadius: 15,
                                 offset: const Offset(0, 8),
                               )
@@ -166,7 +166,8 @@ class _DetailReservationScreenState extends State<DetailReservationScreen> {
                                     SizedBox(height: height * 0.004),
                                     Row(
                                       children: [
-                                        Icon(Icons.location_on_rounded, color: AppColors.bluetez, size: width * 0.04),
+                                        Icon(Icons.location_on_rounded,
+                                            color: AppColors.black, size: width * 0.04),
                                         const SizedBox(width: 4),
                                         Text(
                                           "Jan Thiel, Curacao",
@@ -197,7 +198,7 @@ class _DetailReservationScreenState extends State<DetailReservationScreen> {
                                   Container(
                                     padding: EdgeInsets.symmetric(horizontal: width * 0.02, vertical: 3),
                                     decoration: BoxDecoration(
-                                      color: AppColors.blue.withOpacity(0.7),
+                                      color: AppColors.blue.withValues(alpha :0.7),
                                       borderRadius: BorderRadius.circular(100),
                                     ),
                                     child: Text(
@@ -238,7 +239,7 @@ class _DetailReservationScreenState extends State<DetailReservationScreen> {
                         Text(
                           "Fort Nasau offers an unparalleled escape into the caribbean serenity.Perched atop the limestone cliffs of jan Thiel thios architectural masterpiece blends minimalist design with the organic beauty of the tropical landscape.Enjoy private beach access,a chef-curated kitchen,and 360-degree views of the vibrant ocean sunset.",
                           style: GoogleFonts.poppins(
-                            color: AppColors.black.withOpacity(0.75),
+                            color: AppColors.black.withValues(alpha :0.75),
                             fontSize: width * 0.034,
                             fontWeight: FontWeight.w400,
                             height: 1.45,
@@ -282,7 +283,7 @@ class _DetailReservationScreenState extends State<DetailReservationScreen> {
                     child: Container(
                       padding: EdgeInsets.all(width * 0.04),
                       decoration: BoxDecoration(
-                        color: AppColors.grey.withOpacity(0.6),
+                        color: AppColors.grey.withValues(alpha :0.6),
                         borderRadius: BorderRadius.circular(24),
                       ),
                       child: Column(
@@ -291,7 +292,7 @@ class _DetailReservationScreenState extends State<DetailReservationScreen> {
                           Container(
                             padding: EdgeInsets.symmetric(horizontal: width * 0.03, vertical: height * 0.008),
                             decoration: BoxDecoration(
-                              color: AppColors.blue.withOpacity(0.25),
+                              color: AppColors.blue.withValues(alpha :0.25),
                               borderRadius: BorderRadius.circular(100),
                             ),
                             child: Row(
@@ -351,8 +352,8 @@ class _DetailReservationScreenState extends State<DetailReservationScreen> {
                     child: Container(
                       padding: EdgeInsets.all(width * 0.04),
                       decoration: BoxDecoration(
-                        color: AppColors.grey.withOpacity(0.6),
-                        borderRadius: BorderRadius.circular(24),
+                        color: AppColors.grey.withValues(alpha :0.6),
+                        borderRadius: BorderRadius.circular(20),
                       ),
                       child: Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -388,7 +389,7 @@ class _DetailReservationScreenState extends State<DetailReservationScreen> {
                                 },
                                 child: CircleAvatar(
                                   radius: 14,
-                                  backgroundColor: AppColors.blue.withOpacity(0.3),
+                                  backgroundColor: AppColors.blue.withValues(alpha :0.3),
                                   child: const Icon(Icons.remove, size: 14, color: AppColors.black),
                                 ),
                               ),
@@ -407,7 +408,7 @@ class _DetailReservationScreenState extends State<DetailReservationScreen> {
                                 },
                                 child: CircleAvatar(
                                   radius: 14,
-                                  backgroundColor: AppColors.blue.withOpacity(0.3),
+                                  backgroundColor: AppColors.blue.withValues(alpha :0.3),
                                   child: const Icon(Icons.add, size: 14, color: AppColors.black),
                                 ),
                               ),
@@ -439,7 +440,7 @@ class _DetailReservationScreenState extends State<DetailReservationScreen> {
                           width: double.infinity,
                           padding: EdgeInsets.symmetric(horizontal: width * 0.05),
                           decoration: BoxDecoration(
-                            color: AppColors.grey.withOpacity(0.6),
+                            color: AppColors.grey.withValues(alpha :0.6),
                             borderRadius: BorderRadius.circular(100),
                           ),
                           child: DropdownButtonHideUnderline(
@@ -507,7 +508,7 @@ class _DetailReservationScreenState extends State<DetailReservationScreen> {
                                 child: Container(
                                   padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
                                   decoration: BoxDecoration(
-                                    color: AppColors.blue.withOpacity(0.85),
+                                    color: AppColors.blue.withValues(alpha :0.85),
                                     borderRadius: BorderRadius.circular(100),
                                   ),
                                   child: Row(
@@ -545,7 +546,7 @@ class _DetailReservationScreenState extends State<DetailReservationScreen> {
                 color: const Color(0xFFE4F3F5),
                 borderRadius: const BorderRadius.vertical(top: Radius.circular(32)),
                 boxShadow: [
-                  BoxShadow(color: Colors.black.withOpacity(0.05), blurRadius: 10, offset: const Offset(0, -4))
+                  BoxShadow(color: Colors.black.withValues(alpha :0.05), blurRadius: 10, offset: const Offset(0, -4))
                 ],
               ),
               child: Row(
@@ -624,17 +625,17 @@ class _DetailReservationScreenState extends State<DetailReservationScreen> {
         duration: const Duration(milliseconds: 200),
         padding: EdgeInsets.symmetric(horizontal: width * 0.04, vertical: 8),
         decoration: BoxDecoration(
-          color: isSelected ? AppColors.blue.withOpacity(0.65) : AppColors.blue.withOpacity(0.15),
+          color: isSelected ? AppColors.blue.withValues(alpha :0.65) : AppColors.blue.withValues(alpha :0.15),
           borderRadius: BorderRadius.circular(100),
           border: Border.all(
-            color: isSelected ? Colors.transparent : AppColors.blue.withOpacity(0.3),
+            color: isSelected ? Colors.transparent : AppColors.blue.withValues(alpha :0.3),
             width: 1,
           ),
         ),
         child: Text(
           label,
           style: GoogleFonts.poppins(
-            color: isSelected ? Colors.white : AppColors.black.withOpacity(0.7),
+            color: isSelected ? Colors.white : AppColors.black.withValues(alpha :0.7),
             fontSize: width * 0.032,
             fontWeight: isSelected ? FontWeight.w600 : FontWeight.w500,
           ),
@@ -717,7 +718,7 @@ class _DetailReservationScreenState extends State<DetailReservationScreen> {
                   height: width * 0.09,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: isSelected ? AppColors.blue.withOpacity(0.6) : Colors.transparent,
+                    color: isSelected ? AppColors.blue.withValues(alpha :0.6) : Colors.transparent,
                   ),
                   child: Center(
                     child: Text(

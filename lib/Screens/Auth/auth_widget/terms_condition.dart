@@ -54,7 +54,7 @@ PreferredSizeWidget _buildCustomAppBar(double width, double height, String title
             height: width * 0.13,
             decoration: BoxDecoration(
               shape: BoxShape.circle,
-              color: const Color(0xFF5CE1E6).withOpacity(0.6),
+              color: const Color(0xFF5CE1E6).withValues(alpha :0.6),
             ),
             child: Icon(Icons.arrow_back, color: Colors.white, size: width * 0.070),
           ),
